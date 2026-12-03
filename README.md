@@ -15,8 +15,8 @@ Every setup is the server URL plus a sign-in to American Spend on first use. No 
 
 | Client | How |
 |---|---|
-| **Claude** | [Add in Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=American+Spend&connectorUrl=https%3A%2F%2Fplatform.americanspend.com%2Fmcp), or Customize › Connectors › Add custom connector and paste the URL. |
-| **ChatGPT** | On the web, paid plans: [chatgpt.com/plugins](https://chatgpt.com/plugins) › Add › Add custom MCP server, then paste the URL. |
+| **Claude** | [Add it in Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=American+Spend&connectorUrl=https%3A%2F%2Fplatform.americanspend.com%2Fmcp) with the name and URL already filled in. |
+| **ChatGPT** | [Install the plugin](https://chatgpt.com/plugins/plugin_asdk_app_6afc88129c908191bde7f4d08db6eb3e), then sign in. |
 | **Claude Code** | `claude mcp add --transport http AmericanSpend https://platform.americanspend.com/mcp` |
 | **Codex** | `codex mcp add AmericanSpend --url https://platform.americanspend.com/mcp` |
 | **Cursor** | Settings › Customize › MCPs › New MCP Server, with the config below. |
