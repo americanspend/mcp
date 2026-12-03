@@ -51,14 +51,14 @@ On a company workspace (Claude Team or Enterprise, ChatGPT Business or Enterpris
 | `search_merchants` | Find a merchant when a name is ambiguous. |
 | `list_benchmarks`, `benchmark_series`, `compare_to_benchmark` | Public US series (BLS, Census, BEA, OECD) and how the model tracks them. |
 | `coverage`, `panel` | Which days are complete, and how many accounts the model covers. |
-| `get_plan`, `get_credit_balance`, `create_upgrade_checkout`, `create_topup_checkout`, `get_topup_status` | Your plan and credits, and checkout links for Pro and credit packs. |
+| `get_plan`, `get_credit_balance`, `create_upgrade_checkout`, `create_topup_checkout`, `get_topup_status` | Your plan and credits, a checkout for credit packs, and an email to upgrade to Enterprise. |
 | `report_issue`, `about_american_spend` | Report an answer that looks wrong; how to cite American Spend. |
 
 The data tools only read. Results are aggregates: no transactions, no account identifiers.
 
 ## Pricing
 
-Free to start, with a monthly credit allowance. Pro and credit packs add more. See [pricing](https://docs.americanspend.com/pricing/what-a-call-costs).
+Free to start, with a monthly credit allowance. Credit packs add more. Enterprise is by contract: sales@americanspend.com. See [pricing](https://docs.americanspend.com/pricing/what-a-call-costs).
 
 ## Links
 
