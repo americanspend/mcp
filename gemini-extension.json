@@ -1,0 +1,11 @@
+{
+  "name": "american-spend",
+  "version": "1.0.1",
+  "description": "Daily US consumer card spending by merchant, brand, category and place, plus CPI benchmarks.",
+  "mcpServers": {
+    "american-spend": {
+      "url": "https://platform.americanspend.com/mcp",
+      "type": "http"
+    }
+  }
+}
